@@ -1,0 +1,40 @@
+大市口 / 交通模型署名 / Vehicle mesh credits
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+来源为 Sketchfab，模型文件经 Objaverse 取得。原模型已统一比例、重设着色与材质，拆分和简化网格，添加轮轴动画、模拟车牌、车灯与动态阴影。
+Original Sketchfab meshes accessed via Objaverse. Adaptations include rescaling, replacing materials, simplifying geometry, axle rigs, simulated plates, lights and ray-traced shadows.
+
+Tesla M3 model — wintrez (https://sketchfab.com/wintrez)
+https://sketchfab.com/models/3a602469d7874d1397efa67182198705
+
+2015 Audi Q7 — razor24 (https://sketchfab.com/razor24)
+https://sketchfab.com/models/65917c52e0b24f1289126128600ed7aa
+
+Mazda CX-5 — tnnv (https://sketchfab.com/tnnv)
+https://sketchfab.com/models/0ca0354c7b2a41bbb84c835ff046e8e5
+
+Golf R32 — Nick Broad (https://sketchfab.com/nickbroad)
+https://sketchfab.com/models/8171332b39be45e896a7fdf3c3e66354
+
+Volkswagen Passat — I3D (https://sketchfab.com/I3D99)
+https://sketchfab.com/models/480c0793f02b43d78b0d0c4a0eb6acb6
+
+Nissan Sentra B17 — Davidson (https://sketchfab.com/Davidson741)
+https://sketchfab.com/models/4e261bd2d93a438ebdabf8cc6b41cf58
+
+Mercedes-Benz Sprinter — Savelliy 07 (https://sketchfab.com/savelliy07)
+https://sketchfab.com/models/152f62800be34652af0545487129ca2e
+
+Honda civic — Aldios (https://sketchfab.com/Aldios)
+https://sketchfab.com/models/ff844e296f214e709c0d0691d031c68b
+
+本次改编还包括补建内饰和乘员、改造轮胎和车窗、校正车辆尺寸及增加车灯、车牌等。
+Additional adaptations include new interior details and occupants, tyre and glazing revisions, rescaling, lights and synthetic registration plates.
+公交车及乘员独立建模。号牌、自编号及车辆调度均属模拟。以下资料仅用作形体、材质与线路参考，没有映射原照片。
+Bus and occupants modeled independently. Livery, fleet number, dispatch times, vehicle assignment and plates are illustrative. Photo references only.
+金山网，镇江公交车型及涂装 https://www.jsw.com.cn/2024/0930/1867381.shtml 、https://www.jsw.com.cn/2023/0829/1812496.shtml
+镇江公交，宇通 E10 抵镇 https://www.sina.cn/news/detail/4522295558920993.html
+金山网，104 敬老线途经大市口西站 https://www.jsw.com.cn/2023/1228/1829209.shtml
+金山网，104 线路金山公园至焦山风景区 https://www.jsw.com.cn/2025/1001/1922013.shtml
+宇通 E10 相关车型外观 http://www.yutong.com/products/E10.shtml 、https://www.cnbuses.com/yutong/show-37-1178-11.html
+车尾参考 https://cn.auto-che.com/v/zk/zk6105bevg6a-287-yutong.html
+金山网，镇江出租车配色参考 https://www.jsw.com.cn/2020/1104/1588033.shtml 、https://www.jsw.com.cn/2019/0319/1487959.shtml

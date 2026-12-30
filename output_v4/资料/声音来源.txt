@@ -1,0 +1,61 @@
+镇江大市口  |  城市声景与配乐
+
+街声为多地 CC0 实录的剪辑、拟音和混音，未在大市口采录同期声。城市远景来自深圳，人群包含上海惠南街市的片段，电动公交录于赫尔辛基。车辆、树声、脚步等素材仅作同类声音替代。
+
+配乐《街口有风》为本片新写。古筝、大提琴拨弦、长笛、木鼓、手摇沙锤等来自独立单音采样。演奏节拍、音高、装饰音、走向和混响在 score.py 中编排。没有使用运镜参考片的声轨、音乐或连续乐句。
+
+本工程所用第三方声音素材均按 CC0 1.0 提供，允许商业使用、修改及分享。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+环境录音  |  Freesound
+
+counterphase · Shenzhen roof ambience.wav
+https://freesound.org/people/counterphase/sounds/583697/
+
+lastraindrop · Urban busy traffic by the street
+https://freesound.org/people/lastraindrop/sounds/718465/
+
+rasfrecci_w_donna · huinan_market_street.wav
+https://freesound.org/people/rasfrecci_w_donna/sounds/347020/
+
+ZackSoundLab · Three People Walking on Concrete – Group Footsteps
+https://freesound.org/people/ZackSoundLab/sounds/789609/
+
+Valerie-Vivegnis · 26.07.18- Wind Rustling Tree Leaves on the street
+https://freesound.org/people/Valerie-Vivegnis/sounds/864398/
+
+IENBA · Electric Scooter
+https://freesound.org/people/IENBA/sounds/697379/
+
+Somayeh_Mozaffari · car_helsinki13
+https://freesound.org/people/Somayeh_Mozaffari/sounds/835630/
+
+Donmann · Car by slow Civic and Volvo DonFX.wav
+https://freesound.org/people/Donmann/sounds/237338/
+
+Donmann · Car by slow Acura DonFX.wav
+https://freesound.org/people/Donmann/sounds/237339/
+
+Eelke · nissan-leaf
+https://freesound.org/people/Eelke/sounds/170421/
+
+IENBA · Traffic Passing By
+https://freesound.org/people/IENBA/sounds/828205/
+
+lastraindrop · At dusk, busy and crowded small intersection
+https://freesound.org/people/lastraindrop/sounds/757820/
+
+古筝单音  |  Freesound
+
+Pufermufin · LOVELY CHINESE GUZHENG PLUCKED.wav
+https://freesound.org/people/Pufermufin/sounds/396868/
+
+nanliu_music · GUZHENG - instrument- Single Note - Sound
+https://freesound.org/people/nanliu_music/sounds/847157/
+
+其余独立乐器单音  |  VS Chamber Orchestra Community Edition
+录音 Sam Gossner 和 Simon Dalzell，切样 Elan Hickler / Soundemote。
+https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e
+https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE
+
+sources.json 及 instruments.json 列明各音频来源、摘录时段和校验值。stems 文件夹为公开预听录音的立体声节选。notes 文件夹只保留独立单音。再次混音或者调整镜头长度均可离线完成。
